@@ -1,0 +1,107 @@
+{
+  "site": {
+    "name": "cocozq",
+    "tagline": {
+      "en": "Indie developer software releases",
+      "zh": "个人开发者的软件发布主页"
+    },
+    "bio": {
+      "en": "A hub for my apps across stores and platforms, with release notes and links.",
+      "zh": "这里汇总我发布到各大软件商店/平台的应用与更新信息。"
+    }
+  },
+  "apps": [
+    {
+      "id": "clipzen",
+      "name": "ClipZen",
+      "short": {
+        "en": "Clipboard & snippet manager for faster copy/paste across apps.",
+        "zh": "剪贴板与片段管理工具，让复制粘贴更高效。"
+      },
+      "category": {
+        "en": "Productivity",
+        "zh": "效率"
+      },
+      "platforms": ["Windows", "macOS", "Web"],
+      "latest": {
+        "version": "2.1.0",
+        "date": "2026-04-18",
+        "highlights": [
+          { "en": "New: Quick paste panel (Ctrl+Shift+V)", "zh": "新增：快速粘贴面板（Ctrl+Shift+V）" },
+          { "en": "Improved: Sync speed and conflict handling", "zh": "优化：同步速度与冲突处理" },
+          { "en": "Fixed: Startup issue on some Windows 11 devices", "zh": "修复：部分 Windows 11 设备启动异常" }
+        ]
+      },
+      "links": [
+        { "label": { "en": "Website / Details", "zh": "官网/详情" }, "url": "https://example.com/clipzen", "type": "primary" },
+        { "label": { "en": "Microsoft Store", "zh": "微软商店" }, "url": "https://example.com/clipzen-msstore", "type": "store" },
+        { "label": { "en": "Mac App Store", "zh": "Mac App Store" }, "url": "https://example.com/clipzen-mas", "type": "store" }
+      ],
+      "changelog": [
+        {
+          "version": "2.1.0",
+          "date": "2026-04-18",
+          "items": [
+            { "en": "New: Quick paste panel (Ctrl+Shift+V)", "zh": "新增：快速粘贴面板（Ctrl+Shift+V）" },
+            { "en": "Improved: Sync speed and conflict handling", "zh": "优化：同步速度与冲突处理" },
+            { "en": "Fixed: Startup issue on some Windows 11 devices", "zh": "修复：部分 Windows 11 设备启动异常" }
+          ]
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-03-02",
+          "items": [
+            { "en": "New: Cloud sync (beta)", "zh": "新增：云同步（Beta）" },
+            { "en": "New: Text snippets library", "zh": "新增：文本片段库" },
+            { "en": "Improved: Search performance", "zh": "优化：搜索性能" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focusflow",
+      "name": "FocusFlow",
+      "short": {
+        "en": "A minimalist Pomodoro + task board that runs in your browser.",
+        "zh": "极简番茄钟 + 待办看板，浏览器即开即用。"
+      },
+      "category": {
+        "en": "Tools",
+        "zh": "工具"
+      },
+      "platforms": ["Web"],
+      "latest": {
+        "version": "1.0.0",
+        "date": "2026-04-10",
+        "highlights": [
+          { "en": "New: Weekly stats dashboard", "zh": "新增：每周统计面板" },
+          { "en": "New: One-click shareable focus report", "zh": "新增：一键生成可分享的专注报告" },
+          { "en": "Improved: Keyboard shortcuts", "zh": "优化：键盘快捷键" }
+        ]
+      },
+      "links": [
+        { "label": { "en": "Open now", "zh": "立即使用" }, "url": "https://example.com/focusflow", "type": "primary" },
+        { "label": "GitHub", "url": "https://github.com/cocozq/focusflow", "type": "code" }
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-04-10",
+          "items": [
+            { "en": "New: Weekly stats dashboard", "zh": "新增：每周统计面板" },
+            { "en": "New: One-click shareable focus report", "zh": "新增：一键生成可分享的专注报告" },
+            { "en": "Improved: Keyboard shortcuts", "zh": "优化：键盘快捷键" }
+          ]
+        },
+        {
+          "version": "0.9.5",
+          "date": "2026-03-28",
+          "items": [
+            { "en": "Improved: Task board drag & drop", "zh": "优化：看板拖拽体验" },
+            { "en": "Fixed: Timer drift on background tabs", "zh": "修复：后台标签计时偏移" }
+          ]
+        }
+      ]
+    }
+  ]
+}
