@@ -7,4 +7,21 @@ document.addEventListener('DOMContentLoaded', () => {
       navMenu.classList.toggle('is-active');
     });
   }
+
+  // Theme Switcher Logic
+  const themeSwitcher = document.querySelector('.theme-switcher');
+  if (themeSwitcher) {
+    const currentTheme = localStorage.getItem('site-theme') || 'light';
+    themeSwitcher.value = currentTheme;
+
+    themeSwitcher.addEventListener('change', (e) => {
+      const newTheme = e.target.value;
+      if (newTheme === 'light') {
+        document.documentElement.removeAttribute('data-theme');
+      } else {
+        document.documentElement.setAttribute('data-theme', newTheme);
+      }
+      localStorage.setItem('site-theme', newTheme);
+    });
+  }
 });
