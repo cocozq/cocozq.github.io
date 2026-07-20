@@ -1,0 +1,25 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title"><%= page.title %></h1>
+    <p class="page-description"><%= page.description || 'Apps built for Android, Android TV, HarmonyOS and desktop platforms.' %></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="card-grid">
+      <% (theme.featured_apps || []).forEach(function(app) { %>
+        <article class="card">
+          <div class="card-icon"><%= app.icon %></div>
+          <h3 class="card-title"><%= app.name %></h3>
+          <p class="card-tagline"><%= app.tagline %></p>
+          <p class="card-description"><%= app.description %></p>
+          <div class="card-meta">
+            <span class="rating"><%= '★'.repeat(app.rating || 0) %></span>
+            <a href="/apps/<%= app.id %>/" class="card-link">View →</a>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  </div>
+</section>

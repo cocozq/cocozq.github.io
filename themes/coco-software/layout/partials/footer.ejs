@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <a href="/" class="footer-brand"><%= theme.brand.name || config.title %></a>
+      <ul class="footer-links">
+        <% (theme.footer_links || []).forEach(function(link) { %>
+          <li><a href="<%= link.url %>"><%= link.title %></a></li>
+        <% }) %>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <%= theme.copyright %>
+    </div>
+  </div>
+</footer>

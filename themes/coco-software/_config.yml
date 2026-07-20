@@ -1,0 +1,104 @@
+# Coco Software Theme Config
+
+slogan: Practical Software. Built with Care.
+sub_slogan: Designed to be fast, simple and reliable.
+hero_description: Practical software for Android, Android TV, HarmonyOS, Windows and macOS.
+
+brand:
+  name: Coco Software
+  github: https://github.com/cocozq
+  google_play: https://play.google.com/store/apps/dev?id=cocozq
+  email: contact@cocozq.com
+
+featured_apps:
+  - id: cocofiletv
+    name: CocoFileTV
+    icon: 📺
+    tagline: Android TV File Manager
+    description: Manage files on your Android TV with USB, SMB, FTP, WebDAV and cloud storage support.
+    rating: 5
+    platforms:
+      - Android TV
+    links:
+      google_play: '#'
+      github: '#'
+      download: '#'
+  - id: cocoime
+    name: CocoIME
+    icon: ⌨
+    tagline: Physical Keyboard Input
+    description: A fast and configurable input method for physical keyboards on Android and HarmonyOS.
+    rating: 5
+    platforms:
+      - Android
+      - HarmonyOS
+    links:
+      google_play: '#'
+      github: '#'
+      download: '#'
+  - id: cococontrol
+    name: CocoControl
+    icon: 🖥
+    tagline: Bluetooth Remote
+    description: Turn your phone into a reliable Bluetooth remote control for presentations and media.
+    rating: 5
+    platforms:
+      - Android
+      - iOS
+      - Windows
+      - macOS
+    links:
+      google_play: '#'
+      github: '#'
+      download: '#'
+  - id: cocoproxy
+    name: CocoProxy
+    icon: 🌐
+    tagline: Network Proxy Tool
+    description: Lightweight proxy utility designed for developers and advanced users.
+    rating: 5
+    platforms:
+      - Android
+      - Windows
+      - macOS
+    links:
+      google_play: '#'
+      github: '#'
+      download: '#'
+
+why_points:
+  - title: Fast
+    description: Designed with performance in mind, every interaction feels instant.
+  - title: Cross Platform
+    description: Android, Android TV, HarmonyOS, Windows and macOS.
+  - title: Privacy First
+    description: No unnecessary data collection. Your data stays where it belongs.
+
+projects:
+  - name: HarmonyOS Go Runtime
+    description: Experimental Go runtime support for HarmonyOS native development.
+    link: '#'
+  - name: CCDT Dictionary
+    description: Compact Chinese dialect dictionary dataset and tooling.
+    link: '#'
+  - name: Android Libraries
+    description: Reusable Android components used across Coco Software apps.
+    link: '#'
+  - name: Network Stack
+    description: Lightweight networking primitives for proxy and control applications.
+    link: '#'
+  - name: Open Source Samples
+    description: Minimal example projects for HarmonyOS and Android TV.
+    link: '#'
+
+footer_links:
+  - title: GitHub
+    url: https://github.com/cocozq
+  - title: Google Play
+    url: https://play.google.com/store/apps/dev?id=cocozq
+  - title: Privacy
+    url: /privacy/
+  - title: Contact
+    url: /contact/
+
+copyright: © 2026 Coco Software

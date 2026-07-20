@@ -1,0 +1,25 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title"><%= page.title %></h1>
+    <p class="page-description"><%= page.description || 'Release notes, announcements and milestones.' %></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="news-list">
+      <% if (site.posts.length) { %>
+        <% site.posts.sort('date', -1).each(function(post) { %>
+          <a href="<%= url_for(post.path) %>" class="news-item">
+            <span class="news-title"><%= post.title %></span>
+            <span class="news-date"><%= date(post.date, 'MMMM YYYY') %></span>
+          </a>
+        <% }) %>
+      <% } else { %>
+        <div class="news-item">
+          <span class="news-title">No news yet. Check back soon.</span>
+        </div>
+      <% } %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,93 @@
+<%
+  var appId = page.app_id;
+  var app = (theme.featured_apps || []).find(function(a) { return a.id === appId; });
+  app = app || { name: page.title, icon: '📦', tagline: page.description || '', description: '', platforms: [], links: {} };
+%>
+
+<section class="app-hero">
+  <div class="container">
+    <div class="app-icon"><%= app.icon %></div>
+    <h1 class="app-name"><%= app.name %></h1>
+    <p class="app-tagline"><%= app.tagline %></p>
+    <div class="app-actions">
+      <% if (app.links.google_play) { %>
+        <a href="<%= app.links.google_play %>" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play</a>
+      <% } %>
+      <% if (app.links.github) { %>
+        <a href="<%= app.links.github %>" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+      <% } %>
+      <% if (app.links.download) { %>
+        <a href="<%= app.links.download %>" class="btn btn-secondary">Download</a>
+      <% } %>
+    </div>
+  </div>
+</section>
+
+<section class="app-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Features</h2>
+    </div>
+    <div class="features-grid">
+      <% (page.features || app.features || ['Fast', 'Reliable', 'Cross Platform', 'Privacy First']).forEach(function(feature) { %>
+        <div class="feature-item">
+          <span class="feature-name"><%= feature %></span>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="app-section section-light">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Screenshots</h2>
+    </div>
+    <div class="screenshots">
+      <% ['Phone', 'TV', 'Desktop'].forEach(function(device) { %>
+        <div class="screenshot-placeholder"><%= device %></div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="app-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <% (page.faq || [{ q: 'Is this app free?', a: 'Most features are free. Some advanced capabilities may require a one-time purchase.' }, { q: 'Where is my data stored?', a: 'Your data stays on your device or the storage provider you choose. We do not collect unnecessary data.' }, { q: 'How do I get support?', a: 'You can reach us through the Contact page or open an issue on GitHub.' }]).forEach(function(item) { %>
+        <div class="faq-item">
+          <h3 class="faq-question"><%= item.q %></h3>
+          <p class="faq-answer"><%= item.a %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="app-section section-light">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Release Notes</h2>
+    </div>
+    <div class="release-list">
+      <% (page.releases || [{ version: 'v1.0', date: 'July 2026', notes: 'Initial release.' }]).forEach(function(release) { %>
+        <div class="release-item">
+          <h3 class="release-version"><%= release.version %></h3>
+          <p class="release-date"><%= release.date %></p>
+          <p><%= release.notes %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<% if (page.content && page.content.trim()) { %>
+<section class="app-section">
+  <div class="container page-content">
+    <%- page.content %>
+  </div>
+</section>
+<% } %>

@@ -1,0 +1,33 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="page-title"><%= page.title %></h1>
+    <p class="page-description"><%= page.description || 'Open source work and technical experiments.' %></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="project-grid">
+      <% (theme.projects || []).forEach(function(project) { %>
+        <article class="project-card">
+          <h3 class="project-name">
+            <% if (project.link && project.link !== '#') { %>
+              <a href="<%= project.link %>" target="_blank" rel="noopener noreferrer"><%= project.name %></a>
+            <% } else { %>
+              <%= project.name %>
+            <% } %>
+          </h3>
+          <p class="project-description"><%= project.description %></p>
+        </article>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<% if (page.content && page.content.trim()) { %>
+<section class="section section-light">
+  <div class="container page-content">
+    <%- page.content %>
+  </div>
+</section>
+<% } %>

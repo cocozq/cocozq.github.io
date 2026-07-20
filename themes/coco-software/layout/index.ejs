@@ -1,0 +1,83 @@
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <p class="hero-label"><%= theme.brand.name %></p>
+      <h1 class="hero-title"><%= theme.hero_description %></h1>
+      <p class="hero-description"><%= theme.sub_slogan %></p>
+      <div class="hero-actions">
+        <a href="/apps/" class="btn btn-primary">Explore Apps</a>
+        <a href="/about/" class="btn btn-secondary">About Us</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="logo-grid">
+        <% (theme.featured_apps || []).slice(0, 4).forEach(function(app) { %>
+          <div class="logo-item"><%= app.icon %></div>
+        <% }) %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured Apps</h2>
+      <p class="section-subtitle">Software designed for real-world use.</p>
+    </div>
+    <div class="card-grid">
+      <% (theme.featured_apps || []).forEach(function(app) { %>
+        <article class="card">
+          <div class="card-icon"><%= app.icon %></div>
+          <h3 class="card-title"><%= app.name %></h3>
+          <p class="card-tagline"><%= app.tagline %></p>
+          <p class="card-description"><%= app.description %></p>
+          <div class="card-meta">
+            <span class="rating"><%= '★'.repeat(app.rating || 0) %></span>
+            <a href="/apps/<%= app.id %>/" class="card-link">Open →</a>
+          </div>
+        </article>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Why Coco Software</h2>
+    </div>
+    <div class="why-grid">
+      <% (theme.why_points || []).forEach(function(point) { %>
+        <div class="why-item">
+          <h3 class="why-title"><%= point.title %></h3>
+          <p class="why-description"><%= point.description %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Latest News</h2>
+      <p class="section-subtitle">Updates, releases and announcements.</p>
+    </div>
+    <div class="news-list">
+      <% var latestNews = site.posts.sort('date', -1).limit(3); %>
+      <% if (latestNews.length) { %>
+        <% latestNews.each(function(post) { %>
+          <a href="<%= url_for(post.path) %>" class="news-item">
+            <span class="news-title"><%= post.title %></span>
+            <span class="news-date"><%= date(post.date, 'MMMM YYYY') %></span>
+          </a>
+        <% }) %>
+      <% } else { %>
+        <div class="news-item">
+          <span class="news-title">No news yet. Check back soon.</span>
+        </div>
+      <% } %>
+    </div>
+  </div>
+</section>

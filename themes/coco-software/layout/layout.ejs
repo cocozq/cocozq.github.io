@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="<%= config.language || 'en' %>">
+<head>
+  <title><% if (page.title) { %><%= page.title %> – <% } %><%= config.title || theme.brand.name %></title>
+  <%- partial('partials/head') %>
+</head>
+<body>
+  <%- partial('partials/header') %>
+
+  <main>
+    <%- body %>
+  </main>
+
+  <%- partial('partials/footer') %>
+  <%- js('js/main') %>
+</body>
+</html>
